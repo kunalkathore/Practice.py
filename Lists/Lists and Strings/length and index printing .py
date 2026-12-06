@@ -5,6 +5,18 @@ for char in list_a:
         count += 1
         print(len(num), count , num)
 
+    '''
+        Output:
+            5 0 mango
+            6 1 banana
+            6 2 grapes
+            5 3 apple
+            6 4 orange
+            6 5 kiwi
+            6 6 watermelon
+            6 7 papaya
+    '''
+
 '''
 
 list_a = [["mango", "banana", "grapes", "apple", "orange"], ["kiwi", "watermelon","papaya"]]
