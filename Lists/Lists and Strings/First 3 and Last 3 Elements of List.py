@@ -25,6 +25,14 @@ new_list = list_a[:3] + list_a[n-3:]
 print(new_list)
 
 
+
+
+
+
+
+
+
+
 # approach 3: Using list slicing with a single line
 import sys
 
